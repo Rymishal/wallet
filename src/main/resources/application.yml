@@ -1,1 +1,14 @@
-
+server:
+  port: 9090
+spring:
+  datasource:
+    url: jdbc:h2:file:/data/walletDb;AUTO_SERVER=TRUE
+    driverClassName: org.h2.Driver
+    username: sa
+    password: pwd
+  h2:
+    console:
+      enabled: true
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
